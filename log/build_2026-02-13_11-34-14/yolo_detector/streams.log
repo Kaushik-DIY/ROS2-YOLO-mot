@@ -1,0 +1,17 @@
+[0.971s] Invoking command in '/home/kaushik/ws_mot_nuscenes/build/yolo_detector': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/yolo_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/yolo_detector/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/yolo_detector/build --no-deps symlink_data
+[1.199s] running develop
+[1.342s] running egg_info
+[1.342s] writing yolo_detector.egg-info/PKG-INFO
+[1.342s] writing dependency_links to yolo_detector.egg-info/dependency_links.txt
+[1.342s] writing entry points to yolo_detector.egg-info/entry_points.txt
+[1.343s] writing requirements to yolo_detector.egg-info/requires.txt
+[1.343s] writing top-level names to yolo_detector.egg-info/top_level.txt
+[1.346s] reading manifest file 'yolo_detector.egg-info/SOURCES.txt'
+[1.347s] writing manifest file 'yolo_detector.egg-info/SOURCES.txt'
+[1.349s] running build_ext
+[1.349s] Creating /home/kaushik/ws_mot_nuscenes/install/yolo_detector/lib/python3.10/site-packages/yolo-detector.egg-link (link to .)
+[1.350s] Installing yolo_node script to /home/kaushik/ws_mot_nuscenes/install/yolo_detector/lib/yolo_detector
+[1.351s] 
+[1.351s] Installed /home/kaushik/ws_mot_nuscenes/build/yolo_detector
+[1.351s] running symlink_data
+[1.400s] Invoked command in '/home/kaushik/ws_mot_nuscenes/build/yolo_detector' returned '0': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/yolo_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/yolo_detector/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/yolo_detector/build --no-deps symlink_data

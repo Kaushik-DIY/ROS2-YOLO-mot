@@ -1,0 +1,17 @@
+[1.746s] Invoking command in '/home/kaushik/ws_mot_nuscenes/build/nuscenes_player': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/nuscenes_player/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/nuscenes_player/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/nuscenes_player/build --no-deps symlink_data
+[2.148s] running develop
+[2.403s] running egg_info
+[2.403s] writing nuscenes_player.egg-info/PKG-INFO
+[2.404s] writing dependency_links to nuscenes_player.egg-info/dependency_links.txt
+[2.404s] writing entry points to nuscenes_player.egg-info/entry_points.txt
+[2.404s] writing requirements to nuscenes_player.egg-info/requires.txt
+[2.404s] writing top-level names to nuscenes_player.egg-info/top_level.txt
+[2.406s] reading manifest file 'nuscenes_player.egg-info/SOURCES.txt'
+[2.407s] writing manifest file 'nuscenes_player.egg-info/SOURCES.txt'
+[2.409s] running build_ext
+[2.410s] Creating /home/kaushik/ws_mot_nuscenes/install/nuscenes_player/lib/python3.10/site-packages/nuscenes-player.egg-link (link to .)
+[2.411s] Installing nuscenes_player_node script to /home/kaushik/ws_mot_nuscenes/install/nuscenes_player/lib/nuscenes_player
+[2.411s] 
+[2.411s] Installed /home/kaushik/ws_mot_nuscenes/build/nuscenes_player
+[2.411s] running symlink_data
+[2.446s] Invoked command in '/home/kaushik/ws_mot_nuscenes/build/nuscenes_player' returned '0': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/nuscenes_player/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/nuscenes_player/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/nuscenes_player/build --no-deps symlink_data

@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating mot_tracker.egg-info
+writing mot_tracker.egg-info/PKG-INFO
+writing dependency_links to mot_tracker.egg-info/dependency_links.txt
+writing entry points to mot_tracker.egg-info/entry_points.txt
+writing requirements to mot_tracker.egg-info/requires.txt
+writing top-level names to mot_tracker.egg-info/top_level.txt
+writing manifest file 'mot_tracker.egg-info/SOURCES.txt'
+reading manifest file 'mot_tracker.egg-info/SOURCES.txt'
+writing manifest file 'mot_tracker.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/kaushik/ws_mot_nuscenes/install/mot_tracker/lib/python3.10/site-packages/mot-tracker.egg-link (link to .)
+Installing tracker_node script to /home/kaushik/ws_mot_nuscenes/install/mot_tracker/lib/mot_tracker
+
+Installed /home/kaushik/ws_mot_nuscenes/build/mot_tracker
+running symlink_data
+creating /home/kaushik/ws_mot_nuscenes/install/mot_tracker/share/ament_index
+creating /home/kaushik/ws_mot_nuscenes/install/mot_tracker/share/ament_index/resource_index
+creating /home/kaushik/ws_mot_nuscenes/install/mot_tracker/share/ament_index/resource_index/packages
+symbolically linking /home/kaushik/ws_mot_nuscenes/build/mot_tracker/resource/mot_tracker -> /home/kaushik/ws_mot_nuscenes/install/mot_tracker/share/ament_index/resource_index/packages
+symbolically linking /home/kaushik/ws_mot_nuscenes/build/mot_tracker/package.xml -> /home/kaushik/ws_mot_nuscenes/install/mot_tracker/share/mot_tracker

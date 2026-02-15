@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+nuscenes_eval/__init__.py
+nuscenes_eval/evals_node.py
+nuscenes_eval.egg-info/PKG-INFO
+nuscenes_eval.egg-info/SOURCES.txt
+nuscenes_eval.egg-info/dependency_links.txt
+nuscenes_eval.egg-info/entry_points.txt
+nuscenes_eval.egg-info/requires.txt
+nuscenes_eval.egg-info/top_level.txt
+nuscenes_eval.egg-info/zip-safe
+resource/nuscenes_eval

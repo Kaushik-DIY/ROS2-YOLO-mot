@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating nuscenes_eval.egg-info
+writing nuscenes_eval.egg-info/PKG-INFO
+writing dependency_links to nuscenes_eval.egg-info/dependency_links.txt
+writing entry points to nuscenes_eval.egg-info/entry_points.txt
+writing requirements to nuscenes_eval.egg-info/requires.txt
+writing top-level names to nuscenes_eval.egg-info/top_level.txt
+writing manifest file 'nuscenes_eval.egg-info/SOURCES.txt'
+reading manifest file 'nuscenes_eval.egg-info/SOURCES.txt'
+writing manifest file 'nuscenes_eval.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/kaushik/ws_mot_nuscenes/install/nuscenes_eval/lib/python3.10/site-packages/nuscenes-eval.egg-link (link to .)
+Installing centroid_eval script to /home/kaushik/ws_mot_nuscenes/install/nuscenes_eval/lib/nuscenes_eval
+
+Installed /home/kaushik/ws_mot_nuscenes/build/nuscenes_eval
+running symlink_data
+creating /home/kaushik/ws_mot_nuscenes/install/nuscenes_eval/share/ament_index
+creating /home/kaushik/ws_mot_nuscenes/install/nuscenes_eval/share/ament_index/resource_index
+creating /home/kaushik/ws_mot_nuscenes/install/nuscenes_eval/share/ament_index/resource_index/packages
+symbolically linking /home/kaushik/ws_mot_nuscenes/build/nuscenes_eval/resource/nuscenes_eval -> /home/kaushik/ws_mot_nuscenes/install/nuscenes_eval/share/ament_index/resource_index/packages
+symbolically linking /home/kaushik/ws_mot_nuscenes/build/nuscenes_eval/package.xml -> /home/kaushik/ws_mot_nuscenes/install/nuscenes_eval/share/nuscenes_eval

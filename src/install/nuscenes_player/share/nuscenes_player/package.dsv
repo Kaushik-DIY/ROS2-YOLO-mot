@@ -1,0 +1,9 @@
+source;share/nuscenes_player/hook/pythonpath.ps1
+source;share/nuscenes_player/hook/pythonpath.dsv
+source;share/nuscenes_player/hook/pythonpath.sh
+source;share/nuscenes_player/hook/ament_prefix_path.ps1
+source;share/nuscenes_player/hook/ament_prefix_path.dsv
+source;share/nuscenes_player/hook/ament_prefix_path.sh
+source;../../build/nuscenes_player/share/nuscenes_player/hook/pythonpath_develop.ps1
+source;../../build/nuscenes_player/share/nuscenes_player/hook/pythonpath_develop.dsv
+source;../../build/nuscenes_player/share/nuscenes_player/hook/pythonpath_develop.sh

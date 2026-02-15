@@ -1,0 +1,225 @@
+[0.088s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.088s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x787c64e4c700>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x787c64fc14e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x787c64fc14e0>>)
+[0.223s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.223s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.223s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.223s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.223s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.223s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.223s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/kaushik/ws_mot_nuscenes/src'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(nuscenes_player) by extension 'ros'
+[0.236s] DEBUG:colcon.colcon_core.package_identification:Package 'nuscenes_player' with type 'ros.ament_python' and name 'nuscenes_player'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extension 'ignore'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extension 'ignore_ament_install'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extensions ['colcon_pkg']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extension 'colcon_pkg'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extensions ['colcon_meta']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extension 'colcon_meta'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extensions ['ros']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_detector) by extension 'ros'
+[0.237s] DEBUG:colcon.colcon_core.package_identification:Package 'yolo_detector' with type 'ros.ament_python' and name 'yolo_detector'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extension 'ignore_ament_install'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(yolo_lidar_fusion) by extension 'ros'
+[0.238s] DEBUG:colcon.colcon_core.package_identification:Package 'yolo_lidar_fusion' with type 'ros.ament_python' and name 'yolo_lidar_fusion'
+[0.238s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.238s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.255s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.255s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.257s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/kaushik/ws_mot_nuscenes/install
+[0.258s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 276 installed packages in /opt/ros/humble
+[0.267s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'cmake_args' from command line to 'None'
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'cmake_target' from command line to 'None'
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'cmake_clean_cache' from command line to 'False'
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'cmake_clean_first' from command line to 'False'
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'cmake_force_configure' from command line to 'False'
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'ament_cmake_args' from command line to 'None'
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'catkin_cmake_args' from command line to 'None'
+[0.298s] Level 5:colcon.colcon_core.verb:set package 'nuscenes_player' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.299s] DEBUG:colcon.colcon_core.verb:Building package 'nuscenes_player' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player', 'merge_install': False, 'path': '/home/kaushik/ws_mot_nuscenes/src/nuscenes_player', 'symlink_install': True, 'test_result_base': None}
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'cmake_args' from command line to 'None'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'cmake_target' from command line to 'None'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'cmake_clean_cache' from command line to 'False'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'cmake_clean_first' from command line to 'False'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'cmake_force_configure' from command line to 'False'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'ament_cmake_args' from command line to 'None'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'catkin_cmake_args' from command line to 'None'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_detector' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.299s] DEBUG:colcon.colcon_core.verb:Building package 'yolo_detector' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kaushik/ws_mot_nuscenes/src/build/yolo_detector', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector', 'merge_install': False, 'path': '/home/kaushik/ws_mot_nuscenes/src/yolo_detector', 'symlink_install': True, 'test_result_base': None}
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'cmake_args' from command line to 'None'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'cmake_target' from command line to 'None'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'cmake_clean_cache' from command line to 'False'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'cmake_clean_first' from command line to 'False'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'cmake_force_configure' from command line to 'False'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'ament_cmake_args' from command line to 'None'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'catkin_cmake_args' from command line to 'None'
+[0.299s] Level 5:colcon.colcon_core.verb:set package 'yolo_lidar_fusion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.300s] DEBUG:colcon.colcon_core.verb:Building package 'yolo_lidar_fusion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion', 'merge_install': False, 'path': '/home/kaushik/ws_mot_nuscenes/src/yolo_lidar_fusion', 'symlink_install': True, 'test_result_base': None}
+[0.300s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.300s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.300s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kaushik/ws_mot_nuscenes/src/nuscenes_player' with build type 'ament_python'
+[0.301s] Level 1:colcon.colcon_core.shell:create_environment_hook('nuscenes_player', 'ament_prefix_path')
+[0.302s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.303s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/hook/ament_prefix_path.ps1'
+[0.303s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/hook/ament_prefix_path.dsv'
+[0.304s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/hook/ament_prefix_path.sh'
+[0.304s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.304s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.307s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kaushik/ws_mot_nuscenes/src/yolo_detector' with build type 'ament_python'
+[0.307s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_detector', 'ament_prefix_path')
+[0.307s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/hook/ament_prefix_path.ps1'
+[0.307s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/hook/ament_prefix_path.dsv'
+[0.308s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/hook/ament_prefix_path.sh'
+[0.308s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.308s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.310s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/kaushik/ws_mot_nuscenes/src/yolo_lidar_fusion' with build type 'ament_python'
+[0.310s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_lidar_fusion', 'ament_prefix_path')
+[0.311s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/ament_prefix_path.ps1'
+[0.311s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/ament_prefix_path.dsv'
+[0.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/ament_prefix_path.sh'
+[0.312s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.312s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.522s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kaushik/ws_mot_nuscenes/src/nuscenes_player'
+[0.523s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.523s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.731s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kaushik/ws_mot_nuscenes/src/yolo_detector'
+[0.732s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.732s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.941s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/kaushik/ws_mot_nuscenes/src/yolo_lidar_fusion'
+[0.942s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.947s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.240s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player/build --no-deps symlink_data
+[1.243s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion/build --no-deps symlink_data
+[1.245s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kaushik/ws_mot_nuscenes/src/build/yolo_detector': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/build --no-deps symlink_data
+[1.648s] Level 1:colcon.colcon_core.shell:create_environment_hook('nuscenes_player', 'pythonpath_develop')
+[1.648s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player/share/nuscenes_player/hook/pythonpath_develop.ps1'
+[1.649s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player' returned '0': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player/build --no-deps symlink_data
+[1.649s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player/share/nuscenes_player/hook/pythonpath_develop.dsv'
+[1.650s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/build/nuscenes_player/share/nuscenes_player/hook/pythonpath_develop.sh'
+[1.652s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player' for CMake module files
+[1.653s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player' for CMake config files
+[1.653s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/lib'
+[1.653s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/bin'
+[1.653s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/lib/pkgconfig/nuscenes_player.pc'
+[1.654s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/lib/python3.10/site-packages'
+[1.654s] Level 1:colcon.colcon_core.shell:create_environment_hook('nuscenes_player', 'pythonpath')
+[1.654s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/hook/pythonpath.ps1'
+[1.654s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/hook/pythonpath.dsv'
+[1.655s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/hook/pythonpath.sh'
+[1.655s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/bin'
+[1.655s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nuscenes_player)
+[1.656s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/package.ps1'
+[1.656s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/package.dsv'
+[1.657s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/package.sh'
+[1.658s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/package.bash'
+[1.658s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/nuscenes_player/package.zsh'
+[1.659s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kaushik/ws_mot_nuscenes/src/install/nuscenes_player/share/colcon-core/packages/nuscenes_player)
+[1.660s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_lidar_fusion', 'pythonpath_develop')
+[1.660s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/pythonpath_develop.ps1'
+[1.661s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion' returned '0': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion/build --no-deps symlink_data
+[1.661s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/pythonpath_develop.dsv'
+[1.661s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/build/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/pythonpath_develop.sh'
+[1.662s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion' for CMake module files
+[1.662s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion' for CMake config files
+[1.663s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/lib'
+[1.663s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/bin'
+[1.663s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/lib/pkgconfig/yolo_lidar_fusion.pc'
+[1.663s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/lib/python3.10/site-packages'
+[1.663s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_lidar_fusion', 'pythonpath')
+[1.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/pythonpath.ps1'
+[1.664s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/pythonpath.dsv'
+[1.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/hook/pythonpath.sh'
+[1.664s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/bin'
+[1.664s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_lidar_fusion)
+[1.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/package.ps1'
+[1.665s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/package.dsv'
+[1.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/package.sh'
+[1.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/package.bash'
+[1.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/yolo_lidar_fusion/package.zsh'
+[1.666s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kaushik/ws_mot_nuscenes/src/install/yolo_lidar_fusion/share/colcon-core/packages/yolo_lidar_fusion)
+[1.668s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_detector', 'pythonpath_develop')
+[1.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/share/yolo_detector/hook/pythonpath_develop.ps1'
+[1.668s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kaushik/ws_mot_nuscenes/src/build/yolo_detector' returned '0': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/build --no-deps symlink_data
+[1.668s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/share/yolo_detector/hook/pythonpath_develop.dsv'
+[1.669s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/share/yolo_detector/hook/pythonpath_develop.sh'
+[1.669s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector' for CMake module files
+[1.669s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector' for CMake config files
+[1.670s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/lib'
+[1.670s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/bin'
+[1.670s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/lib/pkgconfig/yolo_detector.pc'
+[1.670s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/lib/python3.10/site-packages'
+[1.670s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_detector', 'pythonpath')
+[1.670s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/hook/pythonpath.ps1'
+[1.671s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/hook/pythonpath.dsv'
+[1.671s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/hook/pythonpath.sh'
+[1.671s] Level 1:colcon.colcon_core.environment:checking '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/bin'
+[1.672s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_detector)
+[1.672s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/package.ps1'
+[1.672s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/package.dsv'
+[1.673s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/package.sh'
+[1.673s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/package.bash'
+[1.673s] INFO:colcon.colcon_core.shell:Creating package script '/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector/package.zsh'
+[1.674s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/colcon-core/packages/yolo_detector)
+[1.674s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.674s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.674s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.674s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.679s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.679s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.679s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.689s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.690s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kaushik/ws_mot_nuscenes/src/install/local_setup.ps1'
+[1.691s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kaushik/ws_mot_nuscenes/src/install/_local_setup_util_ps1.py'
+[1.693s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kaushik/ws_mot_nuscenes/src/install/setup.ps1'
+[1.694s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kaushik/ws_mot_nuscenes/src/install/local_setup.sh'
+[1.694s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kaushik/ws_mot_nuscenes/src/install/_local_setup_util_sh.py'
+[1.695s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kaushik/ws_mot_nuscenes/src/install/setup.sh'
+[1.695s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kaushik/ws_mot_nuscenes/src/install/local_setup.bash'
+[1.696s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kaushik/ws_mot_nuscenes/src/install/setup.bash'
+[1.697s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kaushik/ws_mot_nuscenes/src/install/local_setup.zsh'
+[1.697s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kaushik/ws_mot_nuscenes/src/install/setup.zsh'

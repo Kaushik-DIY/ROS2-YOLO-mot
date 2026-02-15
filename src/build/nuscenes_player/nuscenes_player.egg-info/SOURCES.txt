@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+nuscenes_player/__init__.py
+nuscenes_player/nuscenes_player_node.py
+nuscenes_player.egg-info/PKG-INFO
+nuscenes_player.egg-info/SOURCES.txt
+nuscenes_player.egg-info/dependency_links.txt
+nuscenes_player.egg-info/entry_points.txt
+nuscenes_player.egg-info/requires.txt
+nuscenes_player.egg-info/top_level.txt
+nuscenes_player.egg-info/zip-safe
+resource/nuscenes_player

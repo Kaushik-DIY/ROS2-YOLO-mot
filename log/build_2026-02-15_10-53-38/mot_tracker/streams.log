@@ -1,0 +1,17 @@
+[3.142s] Invoking command in '/home/kaushik/ws_mot_nuscenes/build/mot_tracker': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/mot_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/mot_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/mot_tracker/build --no-deps symlink_data
+[3.792s] running develop
+[4.057s] running egg_info
+[4.058s] writing mot_tracker.egg-info/PKG-INFO
+[4.058s] writing dependency_links to mot_tracker.egg-info/dependency_links.txt
+[4.058s] writing entry points to mot_tracker.egg-info/entry_points.txt
+[4.058s] writing requirements to mot_tracker.egg-info/requires.txt
+[4.059s] writing top-level names to mot_tracker.egg-info/top_level.txt
+[4.061s] reading manifest file 'mot_tracker.egg-info/SOURCES.txt'
+[4.066s] writing manifest file 'mot_tracker.egg-info/SOURCES.txt'
+[4.068s] running build_ext
+[4.068s] Creating /home/kaushik/ws_mot_nuscenes/install/mot_tracker/lib/python3.10/site-packages/mot-tracker.egg-link (link to .)
+[4.069s] Installing tracker_node script to /home/kaushik/ws_mot_nuscenes/install/mot_tracker/lib/mot_tracker
+[4.069s] 
+[4.070s] Installed /home/kaushik/ws_mot_nuscenes/build/mot_tracker
+[4.070s] running symlink_data
+[4.109s] Invoked command in '/home/kaushik/ws_mot_nuscenes/build/mot_tracker' returned '0': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/mot_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/mot_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/mot_tracker/build --no-deps symlink_data

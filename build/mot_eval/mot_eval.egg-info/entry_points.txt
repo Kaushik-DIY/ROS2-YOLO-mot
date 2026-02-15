@@ -1,0 +1,4 @@
+[console_scripts]
+distance_eval = mot_eval.distance_eval:main
+mot_eval = mot_eval.eval_node:main
+

@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+mot_eval/__init__.py
+mot_eval/distance_eval.py
+mot_eval/eval_node.py
+mot_eval.egg-info/PKG-INFO
+mot_eval.egg-info/SOURCES.txt
+mot_eval.egg-info/dependency_links.txt
+mot_eval.egg-info/entry_points.txt
+mot_eval.egg-info/requires.txt
+mot_eval.egg-info/top_level.txt
+mot_eval.egg-info/zip-safe
+resource/mot_eval

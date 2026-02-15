@@ -1,0 +1,17 @@
+[1.017s] Invoking command in '/home/kaushik/ws_mot_nuscenes/build/yolo_lidar_fusion': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/yolo_lidar_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/yolo_lidar_fusion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/yolo_lidar_fusion/build --no-deps symlink_data
+[1.256s] running develop
+[1.455s] running egg_info
+[1.455s] writing yolo_lidar_fusion.egg-info/PKG-INFO
+[1.455s] writing dependency_links to yolo_lidar_fusion.egg-info/dependency_links.txt
+[1.455s] writing entry points to yolo_lidar_fusion.egg-info/entry_points.txt
+[1.456s] writing requirements to yolo_lidar_fusion.egg-info/requires.txt
+[1.456s] writing top-level names to yolo_lidar_fusion.egg-info/top_level.txt
+[1.458s] reading manifest file 'yolo_lidar_fusion.egg-info/SOURCES.txt'
+[1.459s] writing manifest file 'yolo_lidar_fusion.egg-info/SOURCES.txt'
+[1.461s] running build_ext
+[1.461s] Creating /home/kaushik/ws_mot_nuscenes/install/yolo_lidar_fusion/lib/python3.10/site-packages/yolo-lidar-fusion.egg-link (link to .)
+[1.462s] Installing centroid_fusion script to /home/kaushik/ws_mot_nuscenes/install/yolo_lidar_fusion/lib/yolo_lidar_fusion
+[1.462s] 
+[1.462s] Installed /home/kaushik/ws_mot_nuscenes/build/yolo_lidar_fusion
+[1.465s] running symlink_data
+[1.499s] Invoked command in '/home/kaushik/ws_mot_nuscenes/build/yolo_lidar_fusion' returned '0': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/yolo_lidar_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/yolo_lidar_fusion/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/yolo_lidar_fusion/build --no-deps symlink_data

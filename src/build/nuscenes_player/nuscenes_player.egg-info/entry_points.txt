@@ -1,0 +1,3 @@
+[console_scripts]
+nuscenes_player_node = nuscenes_player.nuscenes_player_node:main
+

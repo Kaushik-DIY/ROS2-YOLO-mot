@@ -1,0 +1,24 @@
+[1.780s] Invoking command in '/home/kaushik/ws_mot_nuscenes/build/mot_eval': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/mot_eval/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/mot_eval/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/mot_eval/build --no-deps symlink_data
+[2.201s] running develop
+[2.443s] running egg_info
+[2.443s] creating mot_eval.egg-info
+[2.443s] writing mot_eval.egg-info/PKG-INFO
+[2.443s] writing dependency_links to mot_eval.egg-info/dependency_links.txt
+[2.443s] writing entry points to mot_eval.egg-info/entry_points.txt
+[2.443s] writing requirements to mot_eval.egg-info/requires.txt
+[2.443s] writing top-level names to mot_eval.egg-info/top_level.txt
+[2.444s] writing manifest file 'mot_eval.egg-info/SOURCES.txt'
+[2.446s] reading manifest file 'mot_eval.egg-info/SOURCES.txt'
+[2.446s] writing manifest file 'mot_eval.egg-info/SOURCES.txt'
+[2.449s] running build_ext
+[2.449s] Creating /home/kaushik/ws_mot_nuscenes/install/mot_eval/lib/python3.10/site-packages/mot-eval.egg-link (link to .)
+[2.450s] Installing mot_eval script to /home/kaushik/ws_mot_nuscenes/install/mot_eval/lib/mot_eval
+[2.450s] 
+[2.451s] Installed /home/kaushik/ws_mot_nuscenes/build/mot_eval
+[2.451s] running symlink_data
+[2.451s] creating /home/kaushik/ws_mot_nuscenes/install/mot_eval/share/ament_index
+[2.451s] creating /home/kaushik/ws_mot_nuscenes/install/mot_eval/share/ament_index/resource_index
+[2.451s] creating /home/kaushik/ws_mot_nuscenes/install/mot_eval/share/ament_index/resource_index/packages
+[2.451s] symbolically linking /home/kaushik/ws_mot_nuscenes/build/mot_eval/resource/mot_eval -> /home/kaushik/ws_mot_nuscenes/install/mot_eval/share/ament_index/resource_index/packages
+[2.452s] symbolically linking /home/kaushik/ws_mot_nuscenes/build/mot_eval/package.xml -> /home/kaushik/ws_mot_nuscenes/install/mot_eval/share/mot_eval
+[2.498s] Invoked command in '/home/kaushik/ws_mot_nuscenes/build/mot_eval' returned '0': PYTHONPATH=/home/kaushik/ws_mot_nuscenes/build/mot_eval/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kaushik/ws_mot_nuscenes/install/mot_eval/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kaushik/ws_mot_nuscenes/build/mot_eval/build --no-deps symlink_data

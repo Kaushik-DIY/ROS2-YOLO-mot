@@ -1,0 +1,3 @@
+[console_scripts]
+centroid_eval = nuscenes_eval.eval_node:main
+

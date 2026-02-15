@@ -1,0 +1,3 @@
+[console_scripts]
+tracker_node = mot_tracker.tracker_node:main
+

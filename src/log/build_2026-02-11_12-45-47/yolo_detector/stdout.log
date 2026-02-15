@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating yolo_detector.egg-info
+writing yolo_detector.egg-info/PKG-INFO
+writing dependency_links to yolo_detector.egg-info/dependency_links.txt
+writing entry points to yolo_detector.egg-info/entry_points.txt
+writing requirements to yolo_detector.egg-info/requires.txt
+writing top-level names to yolo_detector.egg-info/top_level.txt
+writing manifest file 'yolo_detector.egg-info/SOURCES.txt'
+reading manifest file 'yolo_detector.egg-info/SOURCES.txt'
+writing manifest file 'yolo_detector.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/lib/python3.10/site-packages/yolo-detector.egg-link (link to .)
+Installing yolo_node script to /home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/lib/yolo_detector
+
+Installed /home/kaushik/ws_mot_nuscenes/src/build/yolo_detector
+running symlink_data
+creating /home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/ament_index
+creating /home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/ament_index/resource_index
+creating /home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/ament_index/resource_index/packages
+symbolically linking /home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/resource/yolo_detector -> /home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/ament_index/resource_index/packages
+symbolically linking /home/kaushik/ws_mot_nuscenes/src/build/yolo_detector/package.xml -> /home/kaushik/ws_mot_nuscenes/src/install/yolo_detector/share/yolo_detector

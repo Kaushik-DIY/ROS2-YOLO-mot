@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+mot_tracker/__init__.py
+mot_tracker/tracker_node.py
+mot_tracker.egg-info/PKG-INFO
+mot_tracker.egg-info/SOURCES.txt
+mot_tracker.egg-info/dependency_links.txt
+mot_tracker.egg-info/entry_points.txt
+mot_tracker.egg-info/requires.txt
+mot_tracker.egg-info/top_level.txt
+mot_tracker.egg-info/zip-safe
+resource/mot_tracker

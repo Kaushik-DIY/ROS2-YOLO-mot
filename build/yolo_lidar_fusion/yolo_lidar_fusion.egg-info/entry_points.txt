@@ -1,0 +1,3 @@
+[console_scripts]
+centroid_fusion = yolo_lidar_fusion.centroid_fusion_node:main
+

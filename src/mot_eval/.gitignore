@@ -1,0 +1,35 @@
+# ROS2/colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+venvs/
+*.egg-info/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Data (DO NOT COMMIT DATASETS)
+datasets/
+**/nuscenes/**
+*.bag
+*.db3
+
+# Media output
+*.mp4
+*.mkv
+*.avi
+*.gif
+*.png

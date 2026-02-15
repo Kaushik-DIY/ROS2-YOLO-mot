@@ -1,0 +1,9 @@
+source;share/mot_eval/hook/pythonpath.ps1
+source;share/mot_eval/hook/pythonpath.dsv
+source;share/mot_eval/hook/pythonpath.sh
+source;share/mot_eval/hook/ament_prefix_path.ps1
+source;share/mot_eval/hook/ament_prefix_path.dsv
+source;share/mot_eval/hook/ament_prefix_path.sh
+source;../../build/mot_eval/share/mot_eval/hook/pythonpath_develop.ps1
+source;../../build/mot_eval/share/mot_eval/hook/pythonpath_develop.dsv
+source;../../build/mot_eval/share/mot_eval/hook/pythonpath_develop.sh

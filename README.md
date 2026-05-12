@@ -11,7 +11,16 @@ End-to-end perception + tracking demo using **nuScenes**:
 
 ---
 
-## Demo outputs (topics)
+## Demo
+A short output preview of the ROS2 + YOLO + LiDAR fusion multi-object tracking pipeline:
+
+![ROS2 YOLO LiDAR MOT demo](demo.gif)
+
+For the full 14-second video, open: [assets/demo.mp4](demo.mp4)
+
+---
+
+## outputs (topics)
 - Camera image: `/camera/image_raw`
 - LiDAR pointcloud: `/lidar/points`
 - YOLO overlay: `/yolo/overlay`
